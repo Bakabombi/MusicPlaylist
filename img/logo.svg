@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mini Store logo">
+  <rect width="64" height="64" rx="16" fill="#2563eb"/>
+  <path d="M18 24h28a4 4 0 0 1 4 4v12a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8V28a4 4 0 0 1 4-4Z" fill="#fff"/>
+  <circle cx="24" cy="36" r="3" fill="#2563eb"/>
+  <circle cx="40" cy="36" r="3" fill="#2563eb"/>
+  <path d="M20 20h24" stroke="#bfdbfe" stroke-width="3" stroke-linecap="round"/>
+</svg>
